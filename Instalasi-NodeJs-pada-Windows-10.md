@@ -25,23 +25,23 @@ Berikut ini adalah beberapa fitur penting yang menjadikan Node.js pilihan pertam
 * **License:** Node.js dirilis di bawah MIT license
 
 ## B. Ekosistem Sistem Operasi yang dipakai
-ekosistem sistem operasi yang dipakai adalah **Windows 10 Edition Home Single Edition, Versi 1903 (OS Build 18362.535) 64-bit** 
+Ekosistem sistem operasi yang dipakai adalah **Windows 10 Edition Home Single Edition, Versi 1903 (OS Build 18362.535) 64-bit** 
 
 ## C. Langkah-langkah instalasi Node.js
 
-### 1. Download Node JS pada website resminya
+### 1. Download Node JS Installer pada website resminya
 
-Pilih yang sesuai dengan sistem operasi anda, disini saya pilih yang windows installer 64-bit dengan ekstensi _.msi_. Sebaiknya pilih yang **LTS**
+Pilih yang sesuai dengan sistem operasi anda, disini saya pilih yang windows installer 64-bit dengan ekstensi _.msi_. Sebaiknya pilih yang **LTS**.
 
 ![step1](https://user-images.githubusercontent.com/62317084/76925362-c17d6a00-690b-11ea-9798-e7c058352643.jpg)
 
 Tunggu sampai proses download selesai.
 ### 2. Jalankan File yang sudah didownload
-Jalankan file dengan cara klik kanan lalu pilih **install**
+Jalankan file dengan cara klik kanan lalu pilih **install**.
 
 ![step 2](https://user-images.githubusercontent.com/62317084/76926172-4bc6cd80-690e-11ea-8a84-66565e266f8b.jpg)
 ### 3. Ikuti alur instalasi
-Ikuti petunjuk dan User agreement. Dan Tunggu saja sampai proses instalasi selesai
+Ikuti petunjuk dan User agreement. Dan Tunggu saja sampai proses instalasi selesai.
 
 ![step 3](https://user-images.githubusercontent.com/62317084/76926305-a19b7580-690e-11ea-8b47-99a9dd023396.jpg)
 
@@ -56,3 +56,19 @@ Ikuti petunjuk dan User agreement. Dan Tunggu saja sampai proses instalasi seles
 ![step 8](https://user-images.githubusercontent.com/62317084/76927007-731e9a00-6910-11ea-90d7-156f33174f7e.jpg)
 
 ![step 9](https://user-images.githubusercontent.com/62317084/76927013-77e34e00-6910-11ea-8e63-eb39840c6e9f.jpg)
+
+Nahh.. Jika sudah mengikuti tahap-tahap diatas, maka NodeJS sudah berhasil diinstall.
+
+### 4. Mengecek NodeJs dan NPM
+Jika teman-teman ingin mengetahuinya bisa buka command prompt, dan ketikan kode berikut
+
+Untuk melihat versi Node JS yang terinstall
+
+![step 11](https://user-images.githubusercontent.com/62317084/76927577-ef65ad00-6911-11ea-9e3b-f5a5f46d84f2.jpg)
+
+Untuk melihat versi NPM yang terinstall
+
+![step 12](https://user-images.githubusercontent.com/62317084/76927582-f391ca80-6911-11ea-9477-ec8c29fe5da1.jpg)
+
+
+Baik mungkin itu saja yang bisa disampaikan pada artikel kali, semoga bermanfaat!
